@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Non-Source files
+cache
+data
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.xdv
+*.synctex.gz
+
+*.bbl
+*.blg
+
+*.fls
+*.fdb_latexmk
+
+# MacOS
+.DS_Store
+
+# Personal sensitive files
+/report/author.tex
